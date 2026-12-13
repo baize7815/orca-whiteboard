@@ -4,7 +4,9 @@ Orca 的 Excalidraw 白板，加入可保存的 AI 对话。画布可把消息�
 
 ## 安装
 
-Windows、Orca 1.4.308、Node.js 18 或更高版本；完整功能还需要白板 Skill。通过 Orca 安装 GitHub 仓库 `baize7815/orca-whiteboard`，先查看安装命令显示的权限，再由使用者批准。该插件是可信 worker，可以在电脑上以当前用户身份运行代码、启动智能体并向终端发送输入。不要在不信任代码时批准。
+Windows、Orca 1.4.308、Node.js 18 或更高版本；完整功能还需要白板 Skill。**当前版本尚不能从 GitHub 安装**：Orca 把 `orca-whiteboard` 识别为官方保留名称并拒绝第三方安装。社区目录是否收录也尚未确认；不要尝试绕过 Orca 的拒绝。
+
+本机已有的开发版经过用户批准后可用于测试。该插件是可信 worker，可以在电脑上以当前用户身份运行代码、启动智能体并向终端发送输入。不要在不信任代码时批准。
 
 把仓库里的 `skills/whiteboard` 文件夹复制到 `%USERPROFILE%\.agents\skills\whiteboard`；Codex 也可复制到 `%USERPROFILE%\.codex\skills\whiteboard`。打开 Orca 的 Settings → Editor → Auto Save Files，延迟设为 1 秒。原有 Excalidraw 插件可能争用同一文件类型，启用本插件后可在插件设置中禁用原插件。
 
